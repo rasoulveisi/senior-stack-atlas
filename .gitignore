@@ -2,3 +2,10 @@ node_modules/
 .DS_Store
 .agent-work/
 .claude/
+
+# Local secrets
+.env
+.env.*
+.dev.vars*
+!.env.example
+!.dev.vars.example
